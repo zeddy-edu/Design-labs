@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Lab — Interior Design Consultant</title>
+<meta name="description" content="Design Lab is an interior design consultancy for residential and commercial spaces in Mumbai.">
+<meta name="theme-color" content="#F1E9D9">
+<link rel="icon" href="assets/logo/logo-red.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#home" aria-label="Design Lab home"><img src="assets/logo/logo-red.png" alt="Design Lab — Interior Design Consultant"></a>
+  <button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#portfolio">Portfolio</a><a href="#residential">Residential</a><a href="#commercial">Commercial</a><a href="#approach">Approach</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+    <a class="btn" href="#contact">Book a Consultation</a>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <div>
+    <span class="rule"></span>
+    <h1>Interiors planned around the way you live and work.</h1>
+    <p class="lead">Design Lab is an interior design consultancy for homes and commercial spaces in Mumbai. We look after the layout, materials and detailing so the finished space feels considered and works every day.</p>
+    <div class="btns"><a class="btn" href="#portfolio">Explore Our Projects</a><a class="btn ghost" href="#contact">Book a Consultation</a></div>
+  </div>
+  <figure class="hero-fig">
+    <button class="tile hero-img" data-open="foyer:0" aria-label="Open the entrance foyer project"><img src="assets/images/foyer.png" alt="Residential entrance foyer with a backlit stone panel and timber slats"></button>
+    <figcaption>Entrance foyer, residential</figcaption>
+  </figure>
+  <div class="svc"><a href="#residential">Residential<span>View work</span></a><a href="#commercial">Commercial<span>View work</span></a><a href="#turnkey">Turnkey<span>How it works</span></a></div>
+</section>
+
+<section id="intro">
+  <div><span class="rule"></span><h2>Good interiors start with how a space is used.</h2></div>
+  <div>
+    <p class="lead">Before we choose a finish, we understand the people, the routines and the budget behind the project. Storage, lighting, circulation and material choices are worked out together, so the design holds up after handover.</p>
+    <p class="sub">We work on apartments and homes as well as offices and eateries, with the same attention to detail in each.</p>
+  </div>
+</section>
+
+<section id="featured">
+  <div class="head"><h2>Selected projects</h2><a class="link" href="#portfolio">View the full portfolio</a></div>
+  <div class="feat">
+    <button class="tile a" data-open="living-room:0"><img src="assets/images/living-room.png" alt="Living room feature wall in marble finish with fluted timber" style="object-position:center 40%"><figcaption><b>Living room feature wall</b>Residential</figcaption></button>
+    <button class="tile b" data-open="cafeteria:0"><img src="assets/images/cafeteria-seating.png" alt="Cafeteria with orange chairs and a patterned floor"><figcaption><b>Cafeteria interior</b>Commercial</figcaption></button>
+    <button class="tile c" data-open="office:1"><img src="assets/images/office-workstations.png" alt="Office workstations with fluted glass storage" style="object-position:center 40%"><figcaption><b>Office workstations</b>Commercial</figcaption></button>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="head"><h2>What we design</h2></div>
+  <div class="ex">
+    <div><h3>Residential Interiors</h3><p>Apartments and homes planned room by room, from living areas to entrances.</p><a class="link" href="#residential">See residential work</a></div>
+    <div><h3>Commercial Interiors</h3><p>Offices and eating spaces designed to be practical, durable and easy to maintain.</p><a class="link" href="#commercial">See commercial work</a></div>
+    <div><h3>Turnkey Projects</h3><p>Design, planning and execution coordinated as one project, with one point of contact.</p><a class="link" href="#turnkey">How turnkey works</a></div>
+    <div><h3>Premium Interiors</h3><p>Natural stone finishes, timber detailing and layered lighting for homes that call for more.</p><button class="link" data-filter="premium">See premium work</button></div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="head"><h2>Portfolio</h2><p>Select a photograph to view the project, its design concept and more images.</p></div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button aria-pressed="true" data-f="all">All Projects</button><button aria-pressed="false" data-f="residential">Residential</button><button aria-pressed="false" data-f="commercial">Commercial</button><button aria-pressed="false" data-f="premium">Premium</button>
+    <span id="count" role="status"></span>
+  </div>
+  <div class="mason" id="grid"></div>
+</section>
+
+<section id="residential">
+  <div class="cat">
+    <div class="txt"><h2>Residential interiors</h2><p>Homes need to look good and stay practical. We design living spaces around daily routines, with storage, lighting and finishes planned together.</p>
+      <ul><li>Living rooms</li><li>Entrances and foyers</li></ul><button class="link" data-filter="residential">Open in portfolio</button></div>
+    <div class="pair"><button class="tile" data-open="living-room:0"><img src="assets/images/living-room.png" alt="Living room" style="object-position:30% 50%"><figcaption class="cap">Living room</figcaption></button>
+    <button class="tile" data-open="foyer:0"><img src="assets/images/foyer.png" alt="Entrance foyer" style="object-position:55% 50%"><figcaption class="cap">Entrance foyer</figcaption></button></div>
+  </div>
+</section>
+
+<section id="commercial">
+  <div class="cat">
+    <div class="txt"><h2>Commercial interiors</h2><p>Workplaces and eating spaces have to handle heavy daily use. We plan seating, storage and lighting so the space works for staff and visitors alike.</p>
+      <ul><li>Offices and meeting rooms</li><li>Cafeterias and eateries</li></ul><button class="link" data-filter="commercial">Open in portfolio</button></div>
+    <div class="trio"><button class="tile" data-open="cafeteria:1"><img src="assets/images/cafeteria-wide.png" alt="Cafeteria with pendant lights and linear ceiling baffles"><figcaption class="cap">Cafeteria</figcaption></button>
+    <button class="tile" data-open="office:2"><img src="assets/images/office-meeting-room.png" alt="Meeting room with glass-top table"><figcaption class="cap">Meeting room</figcaption></button>
+    <button class="tile" data-open="office:0"><img src="assets/images/office-desks.png" alt="Office desks under fluted glass cabinets"><figcaption class="cap">Office desks</figcaption></button></div>
+  </div>
+</section>
+
+<section id="turnkey"><div class="in">
+  <div><h2>Turnkey projects</h2><p>With a turnkey project, design, planning, execution and coordination run through one process. You deal with one team from the first brief to the final handover.</p><a class="btn" href="#contact">Discuss a turnkey project</a></div>
+  <ol class="steps"><li><b>One brief</b><span>Your requirements and budget are set once and carried through every stage.</span></li><li><b>One plan</b><span>Drawings, material selections and schedules are prepared together.</span></li><li><b>One point of contact</b><span>Site work and vendors are coordinated for you.</span></li></ol>
+</div></section>
+
+<section id="approach">
+  <h2>Our approach</h2>
+  <ol class="steps"><li><b>Understand</b><span>We discuss your needs, routines, preferences and budget, and study the space.</span></li><li><b>Plan</b><span>Layouts, materials and lighting are developed and reviewed with you.</span></li><li><b>Execute</b><span>The design is carried out on site with regular coordination.</span></li><li><b>Deliver</b><span>We check the finished space against the plan and hand it over.</span></li></ol>
+</section>
+
+<section id="about">
+  <div><h2 style="margin-bottom:28px">About Design Lab</h2><p class="lead">Design Lab is an interior design consultancy led by two interior designers and consultants, working across Mumbai.</p>
+  <p>Our philosophy is simple: a good interior should be functional first and beautiful because of it. We care about quality of finish, sensible detailing and spaces that are easy to live and work in.</p>
+  <p>Every project, residential or commercial, begins with a conversation and a clear plan.</p></div>
+  <div><h3>The team</h3><div class="team">
+    <div><b>Tushar Raorane</b><span>Interior Designer &amp; Consultant, Mira Road (E)</span><a class="link" href="tel:+919833959103">98339 59103</a></div>
+    <div><b>Sonali Manjrekar</b><span>Interior Designer &amp; Consultant, Borivali (W)</span><a class="link" href="tel:+919820934500">98209 34500</a></div></div></div>
+</section>
+
+<section id="contact">
+  <div><span class="rule"></span><h2>Book a consultation</h2><p>Tell us about your project. Submitting the form opens a ready-written message in WhatsApp or your email app, which you then send to us.</p>
+    <div class="info">
+      <div><b>Tushar Raorane</b><a href="tel:+919833959103">98339 59103</a><br><a href="mailto:tusharraorane@gmail.com">tusharraorane@gmail.com</a></div>
+      <div><b>Sonali Manjrekar</b><a href="tel:+919820934500">98209 34500</a><br><a href="mailto:sonali.dlab@gmail.com">sonali.dlab@gmail.com</a></div>
+      <div><b>Offices</b>201 D Wing, Dinesh Terrace CHS, Pashwa Nagar, Mira Road (E), Thane 401107<br>1A 104, Nakshatra Tower, Mhada Complex, Chikuwadi Shimpoli, Borivali (W), Mumbai 400092</div></div></div>
+  <form id="form" novalidate>
+    <div class="f"><label for="n">Name</label><input id="n" autocomplete="name" required><span class="err"></span></div>
+    <div class="f"><label for="p">Phone number</label><input id="p" type="tel" inputmode="tel" autocomplete="tel" required><span class="err"></span></div>
+    <div class="f"><label for="e">Email address (optional)</label><input id="e" type="email" autocomplete="email"><span class="err"></span></div>
+    <div class="f"><label for="t">Project type</label><select id="t" required><option value="">Select</option><option>Residential</option><option>Commercial</option><option>Turnkey</option><option>Premium interiors</option></select><span class="err"></span></div>
+    <div class="f"><label for="b">Approximate budget</label><select id="b"><option>Yet to be decided</option><option>₹15–20 lakh</option><option>₹20–40 lakh</option><option>₹40 lakh and above</option></select></div>
+    <div class="f"><label for="m">Preferred consultation method</label><select id="m"><option>Phone call</option><option>WhatsApp chat</option><option>Video call</option><option>Meeting in person</option></select></div>
+    <div class="f w"><label for="d">Brief project description</label><textarea id="d"></textarea></div>
+    <fieldset class="f w"><legend>Send my inquiry via</legend><label><input type="radio" name="via" value="wa" checked>WhatsApp</label><label><input type="radio" name="via" value="mail">Email</label></fieldset>
+    <div class="f w"><button class="btn" type="submit">Submit Inquiry</button></div>
+    <p id="note" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="fgrid">
+    <div><img src="assets/logo/logo-red-large.png" alt="Design Lab — Interior Design Consultant"><p>Interior design for homes and commercial spaces in Mumbai.</p></div>
+    <div><b>Explore</b><a href="#portfolio">Portfolio</a><a href="#residential">Residential</a><a href="#commercial">Commercial</a><a href="#turnkey">Turnkey</a><a href="#about">About Us</a></div>
+    <div><b>Contact</b><a href="tel:+919833959103">Tushar Raorane, 98339 59103</a><a href="tel:+919820934500">Sonali Manjrekar, 98209 34500</a><a href="mailto:tusharraorane@gmail.com">tusharraorane@gmail.com</a><a href="mailto:sonali.dlab@gmail.com">sonali.dlab@gmail.com</a></div>
+  </div>
+  <div class="copy"><span>© <span id="yr"></span> Design Lab. Interior Design Consultant.</span><a href="#top" style="display:inline">Back to top</a></div>
+</footer>
+
+<div id="viewer" role="dialog" aria-modal="true" aria-label="Project viewer">
+  <button class="vclose" id="close">Back to portfolio</button>
+  <div class="stage"><button id="prev" aria-label="Previous image">‹</button><img id="vimg" alt=""><button id="next" aria-label="Next image">›</button></div>
+  <div class="side"><span class="cnt" id="cat"></span><h3 id="vt"></h3><span class="cnt" id="vc"></span>
+    <h4>Overview</h4><p id="vo"></p><h4>Design concept</h4><p id="vd"></p><p style="margin-top:28px"><a class="btn" id="vcta" href="#contact">Book a Consultation</a></p></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
