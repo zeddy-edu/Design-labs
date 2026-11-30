@@ -1,17 +1,58 @@
 /* Design Lab — project data, portfolio, viewer, navigation and contact form. */
 const P={
- foyer:{t:'Entrance foyer',l:'Residential · Premium',c:['residential','premium'],i:[['foyer.png','Entrance foyer with a backlit stone panel']],
+ 'living-room':{t:'Living room',l:'Residential · Premium',c:['residential','premium'],i:[
+  ['residential/2.jpeg','Living room feature wall with marble-finish panel and display niche'],
+  ['residential/6.jpeg','Living and dining area with marble-top table and L-shaped sofa'],
+  ['residential/9.jpeg','Living room with L-shaped sofa and patterned wallpaper wall']],
+  o:'Living areas planned around one clear focal wall, with comfortable seating and a dining zone that sits easily alongside.',
+  d:'Marble-finish backdrops, fluted timber and backlit display niches are combined with soft cove lighting, layered curtains and a quiet neutral palette.'},
+ foyer:{t:'Entrance foyer',l:'Residential · Premium',c:['residential','premium'],i:[
+  ['residential/3.jpeg','Entrance foyer with backlit stone panel, timber slats and planters'],
+  ['residential/11.jpeg','Foyer with stone-finish feature wall and a display niche']],
   o:'A home entrance that works as a first impression, with a stone-finish feature panel, timber slats and planters leading the eye inward.',
   d:'Warm indirect lighting, natural stone patterns and fluted timber create a calm threshold, with a display niche as the focal point.'},
- 'living-room':{t:'Living room feature wall',l:'Residential · Premium',c:['residential','premium'],i:[['living-room.png','Living room feature wall with marble-finish panel']],
-  o:'A living room organised around a single feature wall that combines the television, display storage and a low media unit.',
-  d:'A marble-finish backdrop is framed by fluted timber and a backlit display niche, with soft cove lighting and a patterned wallpaper accent in the passage beyond.'},
- office:{t:'Office interior',l:'Commercial',c:['commercial'],i:[['office-desks.png','Office desks under fluted glass cabinets'],['office-workstations.png','Office workstations'],['office-meeting-room.png','Meeting room with glass-top table']],
-  o:'A compact office with workstations, concealed document storage and a separate meeting room.',
-  d:'Light timber laminates, fluted glass shutters in slim black frames and textured carpet tiles keep the workspace organised and calm. The meeting room adds panelled walls, linear lighting and a frosted glass-top table.'},
- cafeteria:{t:'Cafeteria interior',l:'Commercial',c:['commercial'],i:[['cafeteria-seating.png','Cafeteria with orange chairs'],['cafeteria-wide.png','Cafeteria with pendant lights']],
-  o:'A cafeteria with fixed table seating, counter stools and a glazed partition to the adjoining space.',
-  d:'A black-and-white chevron floor, orange seating and black pendants set the mood, while coloured ceiling baffles and frosted glass patterns add rhythm without crowding the room.'}};
+ entrance:{t:'Entrance lobby and doors',l:'Residential',c:['residential'],i:[
+  ['residential/4.jpeg','Apartment entrance lobby with stone panelling and timber slats'],
+  ['residential/7.jpeg','Entrance lobby with shoe storage and glass-panel door'],
+  ['residential/5.jpeg','Entrance door with a name plaque and planters']],
+  o:'Entrance lobbies and door areas designed to be welcoming and practical, with storage close to the door.',
+  d:'Polished tile flooring with border inlays, concealed lighting, slatted wall panels and a customised name plaque give each entrance its own identity.'},
+ bedrooms:{t:'Bedrooms',l:'Residential',c:['residential'],i:[
+  ['residential/1.jpeg','Master bedroom with green upholstered headboard and floral bedding'],
+  ['residential/12.jpeg','Bedroom with timber bed, blue curtains and wall panelling'],
+  ['residential/8.jpeg','Children\u2019s bedroom with scalloped upholstered headboard']],
+  o:'Bedrooms planned for rest first, with comfortable beds, good curtains and lighting that can be dialled down at night.',
+  d:'Soft upholstered headboards, timber bed bases with concealed lighting, panelled walls and a considered colour per room, from restful green to a playful kids\u2019 room.'},
+ kitchen:{t:'Kitchens',l:'Residential',c:['residential'],i:[
+  ['residential/13.jpeg','Kitchen with glass sliding door and built-in hob'],
+  ['residential/14.jpeg','Parallel kitchen with white marble flooring and linear lighting']],
+  o:'Kitchens laid out for an easy working triangle, with generous counters and closed storage.',
+  d:'Glossy cabinet fronts, fluted glass shutters, marble-pattern flooring and strip lighting under the overhead units keep the room bright and easy to clean.'},
+ bathroom:{t:'Bathroom',l:'Residential',c:['residential'],i:[
+  ['residential/10.jpeg','Bathroom with marble-finish walls and a black vessel basin']],
+  o:'A bathroom finished in light marble-pattern surfaces, with a clean wall-hung layout.',
+  d:'A black vessel basin against slatted vanity panels adds contrast, while recessed linear lighting and a mirrored cabinet keep the space bright.'},
+ office:{t:'Open-plan office',l:'Commercial',c:['commercial'],i:[
+  ['commercial/1.jpeg','Open-plan office with red and blue workstation partitions and a wall graphic'],
+  ['commercial/2.jpeg','Long row of workstations under linear ceiling lights'],
+  ['commercial/3.jpeg','Office aisle with workstations and exposed services ceiling']],
+  o:'A large open-plan workplace with long rows of workstations, clear circulation and meeting areas along the glazed edge.',
+  d:'Colour-coded partitions, textured carpet tiles, linear light fittings and a painted services ceiling give the floor a clear structure without closing it in.'},
+ cabin:{t:'Office workstations',l:'Commercial',c:['commercial'],i:[
+  ['commercial/4.jpeg','Office desk under fluted glass document cabinets'],
+  ['commercial/5.jpeg','Workstations with timber slat partition and glass storage']],
+  o:'A compact office with workstations and concealed document storage built into the wall.',
+  d:'Light timber laminates, fluted glass shutters in slim black frames and textured carpet tiles keep the workspace organised and calm.'},
+ cafeteria:{t:'Cafeteria interior',l:'Commercial',c:['commercial'],i:[
+  ['commercial/6.jpeg','Cafeteria with orange chairs, chevron floor and pendant lights'],
+  ['commercial/7.jpeg','Cafeteria seen through a black-framed glass partition'],
+  ['commercial/9.jpeg','Cafeteria tables and seating with black pendant lights']],
+  o:'A cafeteria with fixed table seating and a glazed partition to the adjoining space.',
+  d:'A black-and-white chevron floor, orange seating and black pendants set the mood, while coloured ceiling baffles and glass partitions add rhythm without crowding the room.'},
+ meeting:{t:'Meeting room',l:'Commercial',c:['commercial'],i:[
+  ['commercial/8.jpeg','Meeting room with frosted glass-top table and panelled wall']],
+  o:'A small meeting room for client discussions, with a framed certificate wall and storage.',
+  d:'Panelled walls, linear lighting, a timber floor and a frosted glass-top table make a formal but warm setting.'}};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 /* images that are not yet in assets/images show a quiet placeholder instead of a broken icon */
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const t=im.closest('.tile');if(t){t.dataset.alt=im.alt;t.classList.add('missing')}},true);
@@ -71,5 +112,3 @@ F.addEventListener('submit',e=>{e.preventDefault();
   note.textContent='WhatsApp should now open with your message. Press send there to reach us. Nothing is stored by this website.';
   if(!w){note.textContent='Your browser blocked the new tab. ';const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Open WhatsApp with your message';note.append(a,'. Nothing is stored by this website.')}}
  else{location.href='mailto:tusharraorane@gmail.com?cc=sonali.dlab@gmail.com&subject='+encodeURIComponent('Consultation inquiry — '+t.value)+'&body='+encodeURIComponent(msg);note.textContent='Your email app should now open with your message. Press send there to reach us. Nothing is stored by this website.'}});
-
-
