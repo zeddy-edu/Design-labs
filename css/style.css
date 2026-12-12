@@ -20,7 +20,9 @@ section{padding:clamp(72px,10vw,136px) var(--pad)}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px var(--pad);background:var(--ivory);border-bottom:1px solid var(--line);border-top:4px solid var(--red);transition:box-shadow .3s,padding .3s}
 header.s{box-shadow:0 8px 28px rgba(52,49,47,.1);padding-block:6px}
+.brand{display:flex;align-items:center;gap:14px;flex-shrink:0;white-space:nowrap}
 .brand img{height:50px;width:auto;transition:height .3s}header.s .brand img{height:44px}
+@media (max-width:600px){.brand{gap:8px}.brand img{height:38px}header.s .brand img{height:34px}}
 nav{display:flex;align-items:center;gap:clamp(18px,2.2vw,34px)}
 nav a:not(.btn){position:relative;text-decoration:none;font-weight:500;font-size:.94rem;padding:6px 0}
 nav a:not(.btn):after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
