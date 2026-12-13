@@ -3,12 +3,16 @@ const P={
  'living-room':{t:'Living room',l:'Residential · Premium',c:['residential','premium'],i:[
   ['residential/2.jpeg','Living room feature wall with marble-finish panel and display niche'],
   ['residential/6.jpeg','Living and dining area with marble-top table and L-shaped sofa'],
-  ['residential/9.jpeg','Living room with L-shaped sofa and patterned wallpaper wall']],
+  ['residential/9.jpeg','Living room with L-shaped sofa and patterned wallpaper wall'],
+  ['residential/lv2.jpeg','Living room full showcase'],
+  ['residential/lv3.jpeg','Living room corner showcase'],
+  ['residential/lv7.jpeg','Living room corner table']],
   o:'Living areas planned around one clear focal wall, with comfortable seating and a dining zone that sits easily alongside.',
   d:'Marble-finish backdrops, fluted timber and backlit display niches are combined with soft cove lighting, layered curtains and a quiet neutral palette.'},
  foyer:{t:'Entrance foyer',l:'Residential · Premium',c:['residential','premium'],i:[
   ['residential/3.jpeg','Entrance foyer with backlit stone panel, timber slats and planters'],
-  ['residential/11.jpeg','Foyer with stone-finish feature wall and a display niche']],
+  ['residential/11.jpeg','Foyer with stone-finish feature wall and a display niche'],
+  ['residential/fw2.jpeg','Corner showcase']],
   o:'A home entrance that works as a first impression, with a stone-finish feature panel, timber slats and planters leading the eye inward.',
   d:'Warm indirect lighting, natural stone patterns and fluted timber create a calm threshold, with a display niche as the focal point.'},
  entrance:{t:'Entrance lobby and doors',l:'Residential',c:['residential'],i:[
@@ -20,12 +24,17 @@ const P={
  bedrooms:{t:'Bedrooms',l:'Residential',c:['residential'],i:[
   ['residential/1.jpeg','Master bedroom with green upholstered headboard and floral bedding'],
   ['residential/12.jpeg','Bedroom with timber bed, blue curtains and wall panelling'],
-  ['residential/8.jpeg','Children\u2019s bedroom with scalloped upholstered headboard']],
+  ['residential/8.jpeg','Children\u2019s bedroom with scalloped upholstered headboard'],
+  ['residential/bed4.jpeg','Bed with blue headboard'],
+  ['residential/bed9.jpeg','Comfort cozy corner'],
+  ['residential/bed14.jpeg','Bed showcase'],
+  ['residential/bed15.jpeg','Bed Showcase']],
   o:'Bedrooms planned for rest first, with comfortable beds, good curtains and lighting that can be dialled down at night.',
   d:'Soft upholstered headboards, timber bed bases with concealed lighting, panelled walls and a considered colour per room, from restful green to a playful kids\u2019 room.'},
  kitchen:{t:'Kitchens',l:'Residential',c:['residential'],i:[
   ['residential/13.jpeg','Kitchen with glass sliding door and built-in hob'],
-  ['residential/14.jpeg','Parallel kitchen with white marble flooring and linear lighting']],
+  ['residential/14.jpeg','Parallel kitchen with white marble flooring and linear lighting'],
+  ['residential/kit.jpeg','Kitchen Showcase']],
   o:'Kitchens laid out for an easy working triangle, with generous counters and closed storage.',
   d:'Glossy cabinet fronts, fluted glass shutters, marble-pattern flooring and strip lighting under the overhead units keep the room bright and easy to clean.'},
  bathroom:{t:'Bathroom',l:'Residential',c:['residential'],i:[
